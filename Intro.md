@@ -1,4 +1,2 @@
-|khfsdghdfz|dtgcjutv|yuggweru8o|
-................................
-|hvhhjvjjvv|....................
-|fugdmtdt|hjvtxrt|
+|question|answer|function|
+|........|......|........|
