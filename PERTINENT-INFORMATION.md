@@ -4,7 +4,7 @@
 |SL.NO.|Components or Parts used|Mechanism/working Principle Identified|Links|
 |------|------------------------|--------------------------------------|-----|
        |ELECTRONICS|MECHANICAL|	
-|------|-----------|----------|----------------------------------------|-----|
+       |-----------|----------|
 1.	|Arduino Uno| 
 
 HC05 or HC06 Bluetooth module
