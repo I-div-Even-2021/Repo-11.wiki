@@ -1,24 +1,18 @@
 # PERTINENT INFORMATION GATHERING
 
 
-|SL.NO.|Components or Parts used|Mechanism/working Principle Identified|Links|
-|------|------------------------|--------------------------------------|-----|
-       |ELECTRONICS|MECHANICAL|	
-       |-----------|----------|
-1.	|Arduino Uno| 
+|SL.NO.|Electronic Components|Mechanical components|Mechanism/working Principle Identified|Links|
+|------|---------------------|---------------------|--------------------------------------|-----|
+   |1.	|Arduino Uno| Robot arm kit(which includes 4 geared motors, 4 wheels with track belts and arm gripper)|The arduino board receives the command from the bluetooth module and provides the digital signal to the motor driver IC L293D. 	
+||https://www.quora.com/What-are-the-requirements-for-a-pick-and-place-robot?top_ans=19344936|
+||HC05 or HC06 Bluetooth module|
 
-HC05 or HC06 Bluetooth module
+||2 X L293D motor driver IC||
 
-2 X L293D motor driver IC
+||12V Battery|
 
-12V Battery	Robot arm kit
-(which includes 4 geared motors, 4 wheels with track belts and arm gripper)
-
-2 X DC motor
-	The arduino board receives the command from the bluetooth module and provides the digital signal to the motor driver IC L293D. 	https://www.quora.com/What-are-the-requirements-for-a-pick-and-place-robot?top_ans=19344936
-
-2.
-
+|||2 X DC motor||
+	
 
 
 
