@@ -1,5 +1,5 @@
 # Course Project Data
-## Project Name: Pick And Place
+## Project Name: Pick And Place bot
 Guide: RADHIKA AMASHI
 
 |Sl no.|Student name|USN|Roll number|
